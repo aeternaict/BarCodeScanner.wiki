@@ -1,5 +1,7 @@
 # Welcome to the BarCodeScanner wiki!
 
+
+
 ![aeternaict testbarcode](https://github.com/aeternaict/BarCodeScanner/blob/master/BarCodeScanner/Assets/TestBarCode/testbarcode.png)
 
 This is Xamarin Android project implemented with [ZXing ("Zebra Crossing") barcode scanning library for Java, Android](https://github.com/zxing/zxing).
