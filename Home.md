@@ -1,9 +1,6 @@
 # Welcome to the BarCodeScanner wiki!
 
-![aeternaict qrcode]
-<center>
-(https://github.com/aeternaict/BarCodeScanner/blob/master/BarCodeScanner/Assets/TestBarCode/aeternaictqr.png)
-</center>
+![aeternaict qrcode](https://github.com/aeternaict/BarCodeScanner/blob/master/BarCodeScanner/Assets/TestBarCode/aeternaictqr.png)
 
 ![aeternaict testbarcode](https://github.com/aeternaict/BarCodeScanner/blob/master/BarCodeScanner/Assets/TestBarCode/testbarcode.png)
 
